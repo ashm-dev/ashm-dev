@@ -551,7 +551,7 @@
  },
  {
   "name": "glibc",
-  "summary": "Patches: 12 committed, 4 open · Bug reports: 2 fixed, 5 open",
+  "summary": "Patches: 12 committed, 1 open · Bug reports: 2 fixed, 5 open",
   "sections": [
    {
     "title": "Patches",
@@ -567,24 +567,6 @@
       "label": "#146961",
       "url": "https://patchwork.sourceware.org/patch/146961/",
       "title": "[v2] nss: Remove redundant seeks in fget*ent [BZ #31936]"
-     },
-     {
-      "state": "open",
-      "label": "#146669",
-      "url": "https://patchwork.sourceware.org/patch/146669/",
-      "title": "[v2] intl: Reduce known_translation_t padding"
-     },
-     {
-      "state": "open",
-      "label": "#146668",
-      "url": "https://patchwork.sourceware.org/patch/146668/",
-      "title": "[v2] locale: Reduce __locale_data padding"
-     },
-     {
-      "state": "open",
-      "label": "#146656",
-      "url": "https://patchwork.sourceware.org/patch/146656/",
-      "title": "intl: Reduce loaded_domain padding"
      },
      {
       "state": "done",

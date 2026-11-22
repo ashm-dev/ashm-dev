@@ -114,15 +114,12 @@ Improved core global runtimes through 39+ merged PRs to CPython and 12 accepted 
 </details>
 
 <details>
-<summary><b>glibc</b><br>Patches: 12 committed, 4 open · Bug reports: 2 fixed, 5 open</summary>
+<summary><b>glibc</b><br>Patches: 12 committed, 1 open · Bug reports: 2 fixed, 5 open</summary>
 
 #### Patches
 
 - 🟡 [#147074](https://patchwork.sourceware.org/patch/147074/) Remove redundant includes
 - 🟢 [#146961](https://patchwork.sourceware.org/patch/146961/) \[v2\] nss: Remove redundant seeks in fget\*ent \[BZ #31936\]
-- 🟡 [#146669](https://patchwork.sourceware.org/patch/146669/) \[v2\] intl: Reduce known\_translation\_t padding
-- 🟡 [#146668](https://patchwork.sourceware.org/patch/146668/) \[v2\] locale: Reduce \_\_locale\_data padding
-- 🟡 [#146656](https://patchwork.sourceware.org/patch/146656/) intl: Reduce loaded\_domain padding
 - 🟢 [#146655](https://patchwork.sourceware.org/patch/146655/) io: Reduce ftw\_frame padding
 - 🟢 [#146653](https://patchwork.sourceware.org/patch/146653/) stdio-common: Reduce printf\_spec padding
 - 🟢 [#145006](https://patchwork.sourceware.org/patch/145006/) \[v3\] libio: Use \_\_wunderflow in \_IO\_getwline\_info
