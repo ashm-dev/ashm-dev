@@ -114,13 +114,14 @@ Improved core global runtimes through 39+ merged PRs to CPython and 12 accepted 
 </details>
 
 <details>
-<summary><b>glibc</b><br>Patches: 12 committed · Bug reports: 2 fixed, 5 open</summary>
+<summary><b>glibc</b><br>Patches: 12 committed, 1 open · Bug reports: 3 fixed, 4 open</summary>
 
 #### Patches
 
 - 🟢 [#146961](https://patchwork.sourceware.org/patch/146961/) \[v2\] nss: Remove redundant seeks in fget\*ent \[BZ #31936\]
 - 🟢 [#146655](https://patchwork.sourceware.org/patch/146655/) io: Reduce ftw\_frame padding
 - 🟢 [#146653](https://patchwork.sourceware.org/patch/146653/) stdio-common: Reduce printf\_spec padding
+- 🟡 [#145665](https://patchwork.sourceware.org/patch/145665/) libio: Reserve space for large obstack writes
 - 🟢 [#145006](https://patchwork.sourceware.org/patch/145006/) \[v3\] libio: Use \_\_wunderflow in \_IO\_getwline\_info
 - 🟢 [#143055](https://patchwork.sourceware.org/patch/143055/) elf: Do not load cache extensions from an old-format ld.so.cache \[BZ #34600\]
 - 🟢 [#142924](https://patchwork.sourceware.org/patch/142924/) \[v2\] math: Set errno to ERANGE for logb (+-0) \[BZ #6793\]
@@ -137,7 +138,7 @@ Improved core global runtimes through 39+ merged PRs to CPython and 12 accepted 
 - 🟡 [BZ #34612](https://sourceware.org/bugzilla/show_bug.cgi?id=34612) localedef: charmap ..(2).. ellipsis incorrectly treated as decimal range
 - 🟢 [BZ #34611](https://sourceware.org/bugzilla/show_bug.cgi?id=34611) wcsftime ignores '#' and '^' flags for %Z (regression introduced in 79b2667d1e)
 - 🟡 [BZ #34609](https://sourceware.org/bugzilla/show_bug.cgi?id=34609) authdes\_pk\_create: free() called on uninitialized pointer on memory allocation failure
-- 🟡 [BZ #34608](https://sourceware.org/bugzilla/show_bug.cgi?id=34608) wordexp: heap buffer overflow (write of size 1 to malloc(0)) expanding $\* or $@ with no positional arguments
+- 🟢 [BZ #34608](https://sourceware.org/bugzilla/show_bug.cgi?id=34608) wordexp: heap buffer overflow (write of size 1 to malloc(0)) expanding $\* or $@ with no positional arguments
 - 🟡 [BZ #34607](https://sourceware.org/bugzilla/show_bug.cgi?id=34607) localedef crashes with SIGSEGV in handle\_ellipsis when LC\_COLLATE contains only an ellipsis
 - 🟢 [BZ #34600](https://sourceware.org/bugzilla/show_bug.cgi?id=34600) \[2.44 regression\] ld.so segfaults at startup with an old-format ld.so.cache
 

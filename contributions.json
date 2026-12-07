@@ -551,7 +551,7 @@
  },
  {
   "name": "glibc",
-  "summary": "Patches: 12 committed · Bug reports: 2 fixed, 5 open",
+  "summary": "Patches: 12 committed, 1 open · Bug reports: 3 fixed, 4 open",
   "sections": [
    {
     "title": "Patches",
@@ -573,6 +573,12 @@
       "label": "#146653",
       "url": "https://patchwork.sourceware.org/patch/146653/",
       "title": "stdio-common: Reduce printf_spec padding"
+     },
+     {
+      "state": "open",
+      "label": "#145665",
+      "url": "https://patchwork.sourceware.org/patch/145665/",
+      "title": "libio: Reserve space for large obstack writes"
      },
      {
       "state": "done",
@@ -658,7 +664,7 @@
       "title": "authdes_pk_create: free() called on uninitialized pointer on memory allocation failure"
      },
      {
-      "state": "open",
+      "state": "done",
       "label": "BZ #34608",
       "url": "https://sourceware.org/bugzilla/show_bug.cgi?id=34608",
       "title": "wordexp: heap buffer overflow (write of size 1 to malloc(0)) expanding $* or $@ with no positional arguments"
